@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 16px; font-family: system-ui, sans-serif; background: #f5f6f8; color: #1c1e21; }
+    main { max-width: 440px; margin: 0 auto; background: #fff; padding: 24px; border-radius: 12px; }
+    label { display: block; margin-top: 16px; font-weight: 600; }
+    input, textarea { width: 100%; margin-top: 6px; padding: 10px; font: inherit; border: 1px solid #c9ccd1; border-radius: 8px; }
+    button { width: 100%; margin-top: 20px; padding: 12px; font: inherit; font-weight: 600; color: #fff; background: #1f5fd6; border: 0; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Contact us</h1>
+    <!-- Replace YOUR_FORMPATRA_ENDPOINT with the URL from your FormPatra form code.
+         If that code includes hidden fields, copy them inside this form too. -->
+    <form action="YOUR_FORMPATRA_ENDPOINT" method="POST">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Send message</button>
+    </form>
+  </main>
+</body>
+</html>
