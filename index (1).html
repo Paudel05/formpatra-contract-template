@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 16px; font-family: system-ui, sans-serif; background: #f5f6f8; color: #1c1e21; }
+    main { max-width: 440px; margin: 0 auto; background: #fff; padding: 24px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.08); }
+    h1 { margin: 0; }
+    label { display: block; margin-top: 16px; font-weight: 600; }
+    input, textarea { width: 100%; margin-top: 6px; padding: 10px; font: inherit; border: 1px solid #c9ccd1; border-radius: 8px; }
+    button { width: 100%; margin-top: 20px; padding: 12px; font: inherit; font-weight: 600; color: #fff; background: #0f8f80; border: 0; border-radius: 8px; cursor: pointer; }
+    .by { text-align: center; font-size: 14px; margin: 16px 0 0; }
+    .by a { color: #0f8f80; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Contact us</h1>
+    <!-- Get your free access key at https://formpatra.onrender.com and replace YOUR_ACCESS_KEY below. -->
+    <form action="https://formpatra.onrender.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+    <p class="by">Powered by <a href="https://formpatra.onrender.com">FormPatra</a></p>
+  </main>
+</body>
+</html>
